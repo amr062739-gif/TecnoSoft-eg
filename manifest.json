@@ -1,0 +1,39 @@
+{
+  "name": "TecnoSoft - Dr.Amr ELghafary",
+  "short_name": "TecnoSoft",
+  "description": "البرمجة والتدريب وتصميم المواقع والبرامج والذكاء الاصطناعي تحت إشراف دكاترة متخصصين في علوم وهندسة الحاسبات.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#071229",
+  "theme_color": "#071229",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
