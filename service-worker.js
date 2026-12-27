@@ -1,7 +1,7 @@
 /* TecnoSoft — Service Worker
    يهدف إلى تفعيل خصائص PWA (تثبيت التطبيق + عمل أساسي دون اتصال) */
 
-var CACHE_NAME = 'tecnosoft-cache-v1';
+var CACHE_NAME = 'tecnosoft-cache-v2';
 var CORE_ASSETS = [
   './',
   './index.html',

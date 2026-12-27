@@ -148,7 +148,7 @@ document.addEventListener('DOMContentLoaded', function () {
       form.reset();
 
       setTimeout(function () {
-        window.open('https://wa.me/201099321173?text=' + text, '_blank');
+        window.open('https://wa.me/201069260769?text=' + text, '_blank');
       }, 700);
 
       setTimeout(function () { formSuccess.classList.remove('show'); }, 6000);
@@ -228,7 +228,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (aiToggleBtn && aiChat) {
 
-    var WA = 'https://wa.me/201099321173';
+    var WA = 'https://wa.me/201069260769';
     var waLine = '\n\nللتواصل المباشر وتفاصيل أكثر: ' + WA;
 
     var knowledgeBase = [
@@ -274,7 +274,7 @@ document.addEventListener('DOMContentLoaded', function () {
       },
       {
         keywords: ['تواصل', 'رقم', 'تليفون', 'هاتف', 'واتساب', 'whatsapp', 'ايميل', 'بريد الكتروني', 'فيسبوك', 'facebook', 'يوتيوب', 'youtube'],
-        answer: 'تقدر تتواصل معنا عبر واتساب مباشرة، أو من خلال صفحة Facebook (TecnoSoftCAI)، أو قناة اليوتيوب Dr. Amr ELghafary، أو المنصة التعليمية، أو التليفون 0109932117.' + waLine
+        answer: 'تقدر تتواصل معنا عبر واتساب مباشرة، أو من خلال صفحة Facebook (TecnoSoftCAI)، أو قناة اليوتيوب Dr. Amr ELghafary، أو المنصة التعليمية، أو التليفون 01099321173.' + waLine
       },
       {
         keywords: ['فرع', 'مكان', 'عنوان', 'اونلاين', 'اوفلاين', 'اماكن'],
